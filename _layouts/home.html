@@ -34,7 +34,9 @@
                 <a href="{{ '/about' | relative_url }}" class="link home-nav-link">About</a>
                 <a href="{{ '/blog/' | relative_url }}" class="link home-nav-link">Blog</a>
                 <a href="{{ '/tutorials' | relative_url }}" class="link home-nav-link">Tutorials</a>
+                {% if site.feature_flags.resume %}
                 <a href="{{ '/work' | relative_url }}" class="link home-nav-link">Resume</a>
+                {% endif %}
                 <a href="{{ '/arcade/' | relative_url }}" class="link home-nav-link">Arcade</a>
             </nav>
         </div>

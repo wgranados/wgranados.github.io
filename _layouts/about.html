@@ -5,6 +5,7 @@ layout: default
 <div id="about" class="container about-page">
     <h1>About</h1>
 
+    {% if site.feature_flags.resume %}
     <p>
         Hey there! I'm William, a software developer based in Toronto, Canada.
         I studied Computer Science and Statistics at the University of Toronto.
@@ -12,6 +13,7 @@ layout: default
         guitar, TV shows, and staying active with hiking and biking. For the professional side of things, check out my
         <a href="{{ '/work' | relative_url }}">resume</a>.
     </p>
+    {% endif %}
 
     <p>
         I maintain this website to share things that are meaningful to me: the occasional
