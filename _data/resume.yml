@@ -18,17 +18,17 @@ experience:
     title: "Software Engineer II to III, Ads Targeting"
     location: "Toronto, ON"
     tech: ""
-    range: July 2022 - 2025
+    range: July 2022 - June 2025
     bullets:
       - "Owned experiments, infrastructure migrations, and full-stack Beta rollouts for audience-targeting products, including community, interest, pixel, device, and geolocation (city). Work spanned the targeting stack: campaign-management UI, public APIs, data pipelines, targeting data readers/writers, and ad-server shard matching"
-      - "Served as a subject matter expert (SME) on community, interest, and gender targeting, including the Interest Targeting V2 GA. Contextual Gender Targeting generated $10M+ in new ad revenue"
+      - "Served as a subject matter expert (SME) on community, interest, and gender targeting, including the Interest Targeting V2 (ITv2) GA. Both ITv2 and Contextual Gender Targeting generated $10M+ in new ad revenue each"
       - "Led the cross-functional Digital Services Act (DSA) Transparency Refactor across web and mobile consumer surfaces and the ad-serving funnel for all targeting products. Built a microservice and added documentation, dashboards, and SLO/SLA alerting, reducing rollout engineering time from ~1 week to ~1 day"
       - "Drove incident response with engineering teams and stakeholders; led postmortems and root-cause investigations, then coordinated follow-up bug fixes, runbook and alert improvements to strengthen on-call health"
   - company: TripAdvisor
     title: "Software Engineer II, Ads Experience"
     location: Remote
     tech: ""
-    range: Oct 2020 - 2022
+    range: Oct 2020 - June 2022
     bullets:
       - "Led high-impact features and large-scale refactors across ad surfaces, including the Layout Shift project that introduced backfill ads. Boosted impressions, CTR, and revenue while enabling B2C monetization through redirected traffic"
       - "Planned and executed the monthly rollout of Travelers' Choice, a consumer product surfacing top-rated businesses. Delivered end-to-end changes across frontend, backend, and database layers with robust support for human + SQL-driven rankings"
