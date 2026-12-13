@@ -9,7 +9,7 @@ experience:
     title: "Software Engineer III, Ads Privacy"
     location: "Toronto, ON"
     tech: ""
-    range: June 2025 - 2026
+    range: July 2025 - 2026
     bullets:
       - "Designed and led a real-time privacy-compliance initiative for Kafka-backed behavioral data, honoring first- and third-party opt-outs across three datasets serving targeting, measurement, and ranking teams. Scaled privacy-preserving processing to handle terabytes of data, helping reduce exposure to millions in GDPR fines"
       - "Led privacy logging for the Age and Gender Beta, a launch associated with $75M in annual revenue. Implemented the logging business logic and Kafka Connect configuration, built an encryption/decryption service with role-based access control (RBAC) for several teams, and added observability, alerts, and documentation"
@@ -18,17 +18,17 @@ experience:
     title: "Software Engineer II to III, Ads Targeting"
     location: "Toronto, ON"
     tech: ""
-    range: 2022 - 2025
+    range: July 2022 - 2025
     bullets:
       - "Owned experiments, infrastructure migrations, and full-stack Beta rollouts for audience-targeting products, including community, interest, pixel, device, and geolocation (city). Work spanned the targeting stack: campaign-management UI, public APIs, data pipelines, targeting data readers/writers, and ad-server shard matching"
       - "Served as a subject matter expert (SME) on community, interest, and gender targeting, including the Interest Targeting V2 GA. Contextual Gender Targeting generated $10M+ in new ad revenue"
       - "Led the cross-functional Digital Services Act (DSA) Transparency Refactor across web and mobile consumer surfaces and the ad-serving funnel for all targeting products. Built a microservice and added documentation, dashboards, and SLO/SLA alerting, reducing rollout engineering time from ~1 week to ~1 day"
-      - "Drove incident response with engineering teams and stakeholders; led postmortems and root-cause investigations, then drove follow-up bug fixes, runbook and alert improvements to strengthen on-call health"
+      - "Drove incident response with engineering teams and stakeholders; led postmortems and root-cause investigations, then coordinated follow-up bug fixes, runbook and alert improvements to strengthen on-call health"
   - company: TripAdvisor
     title: "Software Engineer II, Ads Experience"
     location: Remote
     tech: ""
-    range: 2020 - 2022
+    range: Oct 2020 - 2022
     bullets:
       - "Led high-impact features and large-scale refactors across ad surfaces, including the Layout Shift project that introduced backfill ads. Boosted impressions, CTR, and revenue while enabling B2C monetization through redirected traffic"
       - "Planned and executed the monthly rollout of Travelers' Choice, a consumer product surfacing top-rated businesses. Delivered end-to-end changes across frontend, backend, and database layers with robust support for human + SQL-driven rankings"
@@ -45,7 +45,7 @@ achievements:
   - Beginner-level guitar player; may play a fun song at team outings
 
 skills:
-  - "Languages & Frameworks: Go, Scala, Java, Python, Javascript, TypeScript, React, Airflow, Spark, Flink"
+  - "Languages & Frameworks: Go, Scala, Java, Python, JavaScript, TypeScript, React, Airflow, Spark, Flink"
   - "Cloud & Infrastructure: AWS, GCP, Terraform, Docker, Kubernetes, CI/CD, Prometheus, Grafana"
   - "Data, Messaging & APIs: Cassandra, Redis, BigQuery, PostgreSQL, Kafka, REST, GraphQL, Thrift, gRPC"
   - "AI-Assisted Development: Claude Code, Cursor, Codex"
