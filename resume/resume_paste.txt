@@ -11,8 +11,8 @@ Reddit | Software Engineer II to III, Ads Targeting | Toronto, ON
 Dates: 2022 - 2025
 - Owned experiments, infrastructure migrations, and full-stack Beta rollouts for audience-targeting products, including community, interest, pixel, device, and geolocation (city). Work spanned the targeting stack: campaign-management UI, public APIs, data pipelines, targeting data readers/writers, and ad-server shard matching
 - Served as a subject matter expert (SME) on community, interest, and gender targeting, including the Interest Targeting V2 GA. Contextual Gender Targeting generated $10M+ in new ad revenue
-- Led the cross-functional Digital Services Act (DSA) Transparency Refactor across web and mobile consumer surfaces and the ad-serving funnel for all targeting products. Created microservice with documentation, dashboards, alerting (SLO/SLA), reducing rollout engineering time from ~1 week to ~1 day
-- Managed incident response and resolution with engineering teams and stakeholders; completing postmortems with root-cause analyses and next-steps. Created runbooks and tuned alerts to reduce on-call noise
+- Led the cross-functional Digital Services Act (DSA) Transparency Refactor across web and mobile consumer surfaces and the ad-serving funnel for all targeting products. Built a microservice and added documentation, dashboards, and SLO/SLA alerting, reducing rollout engineering time from ~1 week to ~1 day
+- Drove incident response with engineering teams and stakeholders; led postmortems and root-cause investigations, then drove follow-up bug fixes and runbook and alert improvements to strengthen on-call health
 TripAdvisor | Software Engineer II, Ads Experience | Remote
 Dates: 2020 - 2022
 - Led high-impact features and large-scale refactors across ad surfaces, including the Layout Shift project that introduced backfill ads. Boosted impressions, CTR, and revenue while enabling B2C monetization through redirected traffic
@@ -20,7 +20,7 @@ Dates: 2020 - 2022
 Education
 University of Toronto 2015 - 2020
 Bachelors of Science, Computer Science and Statistics
-- Teaching Assistant for Algorithm Design and Data Structures courses
+- Teaching Assistant for Intro to CS, Data structures, and Algorithm Design courses
 Achievements / Hobbies
 - Student Coach, ICPC team placing 21st of 130 teams against top universities
 - Beginner-level acoustic and electric guitar player; may play a fun song at team outings
