@@ -46,6 +46,6 @@ achievements:
 
 skills:
   - "Languages & Frameworks: Go, Scala, Java, Python, Javascript, TypeScript, React, Airflow, Spark, Flink"
-  - "Cloud & Infrastructure: AWS, GCP, Terraform, Kubernetes, CI/CD, Prometheus, Grafana"
+  - "Cloud & Infrastructure: AWS, GCP, Terraform, Docker, Kubernetes, CI/CD, Prometheus, Grafana"
   - "Data, Messaging & APIs: Cassandra, Redis, BigQuery, PostgreSQL, Kafka, REST, GraphQL, Thrift, gRPC"
   - "AI-Assisted Development: Claude, Cursor, Codex"
