@@ -45,7 +45,7 @@ achievements:
   - Beginner-level acoustic and electric guitar player; may play a fun song at team outings
 
 skills:
-  - "Languages & Frameworks: Go, Scala, Java, Python, TypeScript, React, Airflow, Spark"
+  - "Languages & Frameworks: Go, Scala, Java, Python, Javascript, TypeScript, React, Airflow, Spark, Flink"
   - "Cloud & Infrastructure: AWS, GCP, Terraform, Kubernetes, CI/CD, Prometheus, Grafana"
   - "Data, Messaging & APIs: Cassandra, Redis, BigQuery, PostgreSQL, Kafka, REST, GraphQL, Thrift, gRPC"
   - "AI-Assisted Development: Claude, Cursor, Codex"
