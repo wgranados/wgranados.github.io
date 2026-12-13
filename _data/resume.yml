@@ -9,7 +9,7 @@ experience:
     title: "Software Engineer III, Ads Privacy"
     location: "Toronto, ON"
     tech: ""
-    range: July 2025 - 2026
+    range: July 2025 - December 2026
     bullets:
       - "Designed and led a real-time privacy-compliance initiative for Kafka-backed behavioral data, honoring first- and third-party opt-outs across three datasets serving targeting, measurement, and ranking teams. Scaled privacy-preserving processing to handle terabytes of data, helping reduce exposure to millions in GDPR fines"
       - "Led privacy logging for the Age and Gender Beta, a launch associated with $75M in annual revenue. Implemented the logging business logic and Kafka Connect configuration, built an encryption/decryption service with role-based access control (RBAC) for several teams, and added observability, alerts, and documentation"
