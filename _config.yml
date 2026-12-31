@@ -15,10 +15,6 @@ author:
 contact_form:
   formspree_id: "xlgoqawb"
 
-# Feature flags for selectively exposing sections of the site.
-feature_flags:
-  resume: false
-
 # Build settings
 markdown: kramdown
 

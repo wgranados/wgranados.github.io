@@ -22,7 +22,7 @@ Personal sites are the perfect place to procrastinate productively. Over the las
 
 ## Why bother
 
-A static personal site is not a startup. The goal is not scale; it is clarity. I wanted the blog to be easier to scan, search, and share; the `/work` page to reflect what I actually do without duplicating LaTeX-style resumes in three places; and the whole thing to feel a bit more intentional on slow connections and small screens. Refactors like this are also how I keep Jekyll and “classic” static hosting muscle memory warm next to day-job systems that move much faster.
+A static personal site is not a startup. The goal is not scale; it is clarity. At the time, I wanted the blog to be easier to scan, search, and share, and the `/work` page to reflect what I actually do without duplicating LaTeX-style resumes in three places. I later retired that page and kept only the downloadable `/resume.pdf`. Refactors like this are also how I keep Jekyll and “classic” static hosting muscle memory warm next to day-job systems that move much faster.
 
 ## Stack snapshot
 
@@ -34,7 +34,7 @@ Alongside Jekyll there is a small **Astro** app under `arcade/` for browser game
 
 If you read one file to understand deploys, read `.github/workflows/pages.yml`. The sequence is deliberate:
 
-1. **Resume data** — `python3 resume/parse_paste.py` turns a maintained paste/source into YAML the `/work` page consumes. Doing this *before* Jekyll means the site never renders stale employment bullets because someone forgot a manual edit.
+1. **Resume PDF** — Jekyll copies the root-level `resume.pdf` into `_site`, and the workflow verifies that it exists. Resume sources and the detailed master resume are maintained separately from the public site.
 
 2. **Jekyll** — `JEKYLL_ENV=production bundle exec jekyll build` produces `_site/` with posts under stable `/blog/...` URLs (`permalink: /blog/:year-:month-:day/:title` in `_config.yml`).
 
